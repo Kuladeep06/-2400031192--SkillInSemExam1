@@ -1,0 +1,29 @@
+.click-container {
+  text-align: center;
+  margin-top: 100px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.message {
+  color: #222;
+  margin-bottom: 25px;
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+.click-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.click-btn:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
